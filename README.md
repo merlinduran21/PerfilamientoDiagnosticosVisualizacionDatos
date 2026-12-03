@@ -1,42 +1,49 @@
-# Perfilamiento, diagnóstico y visualización de datos
-
 ## 📌 Descripción del proyecto
 
-Este proyecto analiza los registros de ventas de una empresa de Estados Unidos que vende **artículos de oficina, mobiliario y tecnología** entre **2021 y 2024**.
-La empresa gana cerca del 12,5 % de lo que vende, pero ese dato no muestra si existen productos, lugares o momentos en los que la venta genera pérdidas.
+Este proyecto se enfoca en el **perfilamiento, diagnóstico y visualización** de los registros de ventas de una empresa de Estados Unidos usando **Power Query y Power BI**.
+El objetivo es identificar dónde, cuándo y en qué productos pierde ganancia la empresa y qué lo está causando.
 
-El proyecto destaca el **perfilamiento y la limpieza de datos en Power Query** y la construcción de un dashboard con enfoque de **storytelling** que responde la pregunta ¿dónde, cuándo y en qué productos pierde ganancia la empresa y qué lo está causando?
+El proyecto destaca la **limpieza y transformación de datos**, el análisis de rentabilidad y la visualización con storytelling.
 
 ---
 
 ## 🎯 Objetivos del proyecto
 
-- Perfilar y diagnosticar la calidad de los datos de dos archivos de ventas.
-- Documentar y justificar las transformaciones aplicadas en Power Query.
+- Perfilar y diagnosticar la calidad de los datos de ventas.
+- Limpiar y transformar los datos en Power Query.
 - Comparar ventas y utilidad por categoría, subcategoría y ciudad.
-- Identificar los factores asociados a la pérdida de ganancia.
-- Comunicar los hallazgos mediante un dashboard interactivo orientado a la toma de decisiones.
+- Analizar la relación entre el descuento y la utilidad.
 
 ---
 
 ## 🗂️ Descripción de los datos
 
-El análisis se basa en dos archivos de Excel (Dataset1 y Dataset2) con la misma estructura de 21 variables, que suman 10 084 registros.
+El análisis se basa en dos archivos de Excel con la misma estructura.
 
-- **Pedido** · Order ID, Order Date, Ship Date y Ship Mode
-- **Cliente** · Customer ID, Customer Name y Segment
-- **Ubicación** · City, State, Postal Code y Region
-- **Producto** · Product ID, Category, Sub-Category y Product Name
-- **Resultados** · Sales, Quantity, Discount y Profit
+### Dataset1 y Dataset2
+- Order ID
+- Order Date
+- Segment
+- City
+- State
+- Region
+- Category
+- Sub-Category
+- Sales
+- Quantity
+- Discount
+- Profit
+
+Los datos representan 10 084 registros de ventas entre 2021 y 2024.
 
 ---
 
-## 🧹 Perfilamiento y limpieza de datos
+## 🔎 Análisis realizado
 
-- Carga con el conector de carpeta y combinación de ambos archivos en una sola tabla.
-- Asignación de tipos de dato con la configuración regional de inglés (Estados Unidos) para leer bien decimales y fechas.
-- División de Order ID en prefijo, año y número de pedido, y simplificación de las etiquetas de Ship Mode.
-- Creación de la variable City-State, porque 72 nombres de ciudad se repiten en estados distintos.
-- Eliminación de Row ID y Country, que no aportaban información para el análisis.
-- Eliminación de los registros con datos faltantes marcados con guion, que representaban menos del 0,1 % del total.
-- Revisión de duplicados, que resultaron
+### 🧹 Perfilamiento y limpieza
+- Combinación de ambos archivos y corrección del formato regional.
+- Revisión de datos faltantes, duplicados y valores atípicos.
+
+### 📊 Rentabilidad
+- Ventas vs utilidad por categoría, subcategoría y ciudad.
+- Utilidad promedio calculada según el nivel de descuento.
